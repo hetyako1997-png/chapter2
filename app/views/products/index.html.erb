@@ -1,0 +1,13 @@
+<h1>商品一覧</h1>
+
+<p>こちらは商品一覧ページです。</p>
+
+<ul>
+  <% @products.each do |product| %>
+      <li>
+      <%= product[:name] %>
+      <%= product[:price] %>円
+    </li>
+  <% end %>
+</ul>
+

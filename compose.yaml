@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    volumes:
+      - .:/app
+      - bundle:/usr/local/bundle
+    environment:
+      BUNDLE_PATH: /usr/local/bundle
+    ports:
+      - "3000:3000"
+    tty: true
+    stdin_open: true
+
+volumes:
+  bundle:
